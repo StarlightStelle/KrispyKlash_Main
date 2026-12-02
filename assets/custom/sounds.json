@@ -649,11 +649,6 @@
       "custom:main/scoreunacquired"
     ]
   },
-	"giftkingswitch": {
-    "sounds": [
-      "custom:main/giftswitch"
-    ]
-  },
        "shrink": {
     "sounds": [
       "custom:main/shrink"

@@ -843,10 +843,6 @@
         },
         {
             "type": "single",
-            "resource": "mcc:island_cosmetics/faction/hat/features/head_faction_features"
-        },
-        {
-            "type": "single",
             "resource": "minecraft:model_textures/dodgebolt/greengeckos_head"
         },
         {
@@ -1548,6 +1544,10 @@
 		{
             "type": "single",
             "resource": "mcc:island_cosmetics/faction/hat/supporter/red_display"
+        },
+		{
+            "type": "single",
+	    "resource": "mcc:island_cosmetics/faction/hat/features/head_faction_features"
         },
 		{
             "type": "single",

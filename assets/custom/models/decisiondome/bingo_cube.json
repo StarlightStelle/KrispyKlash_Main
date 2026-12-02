@@ -1,7 +1,7 @@
 {
 	"credit": "Made with Blockbench",
 	"textures": {
-		"1": "model_textures/decision_dome/bingohalloween_text",
+		"1": "model_textures/decision_dome/bingo_text",
 		"2": "model_textures/decision_dome/game_rim",
 		"3": "model_textures/decision_dome/bingo-sheet",
 		"particle": "model_textures/decision_dome/bingo_text"

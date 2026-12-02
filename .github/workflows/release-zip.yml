@@ -12,13 +12,13 @@ jobs:
 
       - name: Create zip
         run: |
-          zip -r kk_hmain.zip ./*
+          zip -r kk_cmain.zip ./*
       
       - name: Create / update release
         uses: softprops/action-gh-release@v1
         with:
           tag_name: KK_Packs
           name: Latest
-          files: kk_hmain.zip
+          files: kk_cmain.zip
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

@@ -18,7 +18,7 @@
                 "threshold": 2,
                 "model": {
                     "type": "model",
-                    "model": "minecraft:item/hat"
+                    "model": "minecraft:item/witch_hat"
                 }
             },
             {

@@ -3,7 +3,7 @@
 	"credit": "Made with Blockbench",
 	"textures": {
 		"0": "model_textures/rsr/rocket_launcher",
-		"particle": "model_textures/rsr/rocket_launcher"
+		"particle": "mcc:rocket_launcher/rocket_launcher"
 	},
 	"elements": [
 		{
@@ -94,6 +94,19 @@
 				"west": {"uv": [7.5, 0.25, 7.25, 0.75], "texture": "#0"},
 				"up": {"uv": [8, 0.25, 7.5, 0.5], "texture": "#0"},
 				"down": {"uv": [8, 0.5, 7.5, 0.75], "texture": "#0"}
+			}
+		},
+		{
+			"from": [8, 6, -9],
+			"to": [8, 14, -2],
+			"rotation": {"angle": 0, "axis": "y", "origin": [7.66667, 3.03452, 6.79289]},
+			"faces": {
+				"north": {"uv": [1.375, 0.875, 0.375, 1.875], "texture": "#0"},
+				"east": {"uv": [5.75, 0, 6.625, 1], "texture": "#0"},
+				"south": {"uv": [1, 1.875, 0, 2.875], "texture": "#0"},
+				"west": {"uv": [6.625, 0, 5.75, 1], "texture": "#0"},
+				"up": {"uv": [2, 2.25, 1, 2.625], "texture": "#0"},
+				"down": {"uv": [2, 1.875, 1, 2.25], "texture": "#0"}
 			}
 		},
 		{
@@ -236,32 +249,6 @@
 				"west": {"uv": [0.75, 0.75, 2.625, 0], "texture": "#0"},
 				"up": {"uv": [1.125, 2.75, 3, 3.5], "rotation": 90, "texture": "#0"},
 				"down": {"uv": [1.125, 2, 3, 2.75], "rotation": 90, "texture": "#0"}
-			}
-		},
-		{
-			"from": [4, 6, -10],
-			"to": [12, 14, -2],
-			"rotation": {"angle": 0, "axis": "y", "origin": [8, 10, -6]},
-			"faces": {
-				"north": {"uv": [4.625, 0, 5.625, 1], "texture": "#0"},
-				"east": {"uv": [6.625, 0, 5.625, 1], "texture": "#0"},
-				"south": {"uv": [4.625, 2, 5.625, 3], "texture": "#0"},
-				"west": {"uv": [5.625, 0, 6.625, 1], "texture": "#0"},
-				"up": {"uv": [5.625, 1, 6.625, 2], "texture": "#0"},
-				"down": {"uv": [4.625, 1, 5.625, 2], "texture": "#0"}
-			}
-		},
-		{
-			"from": [8, 14, -9],
-			"to": [8, 17, -1],
-			"rotation": {"angle": 0, "axis": "y", "origin": [8, 15.5, -5]},
-			"faces": {
-				"north": {"uv": [9.3375, 4.25, 8.4, 4.65], "texture": "#0"},
-				"east": {"uv": [6.86875, 2.59375, 5.86875, 2.99375], "texture": "#0"},
-				"south": {"uv": [0, 5, 0, 8], "texture": "#0"},
-				"west": {"uv": [5.86875, 2.59375, 6.86875, 2.99375], "texture": "#0"},
-				"up": {"uv": [0, 0, 0, 8], "texture": "#0"},
-				"down": {"uv": [0, 0, 0, 8], "texture": "#0"}
 			}
 		}
 	],
